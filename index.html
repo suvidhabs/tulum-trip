@@ -52,7 +52,7 @@ a{color:var(--cenote)}
 
 .topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding-block:.7rem}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;padding-block:.7rem}
 .tab{display:flex;align-items:center;justify-content:center;gap:.55rem;font:inherit;font-weight:700;font-size:1.02rem;color:var(--ink);text-decoration:none;padding:.8rem .6rem;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);text-align:center;line-height:1.2;transition:background .15s,border-color .15s,color .15s}
 .tab svg{flex:none;width:22px;height:22px;color:var(--cenote)}
 .tab:hover{border-color:var(--cenote)}
@@ -196,6 +196,7 @@ table.flights{width:100%;border-collapse:collapse;font-variant-numeric:tabular-n
     <a class="tab" href="#itinerary" data-view="itinerary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>Itinerary &amp; Votes</a>
     <a class="tab" href="#flights" data-view="flights"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Flight Info</a>
     <a class="tab" href="#airbnb" data-view="airbnb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>Airbnb Info</a>
+    <a class="tab" href="/split.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="13" rx="2.5"/><path d="M2.5 10.5h19M7 15h3"/></svg>Split Costs</a>
   </nav>
   <div class="wrap namerow" id="namerow">
     <label for="nick">Your name</label>
